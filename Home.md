@@ -63,7 +63,7 @@ flowchart TB
 
 1. Voeg `.html`-bestand toe aan een van de static folders (zie diagram)
 2. Voeg route toe aan `script.js` in de `router()` functie
-3. Zorg voor een link met de javascript van je pagina ([linkje](https://www.pietschsoft.com/post/2024/03/22/javascript-include-file-in-another-javascript-file))
+3. Zorg ervoor dat de desbetreffende javascript van je pagina goed geladen wordt ([linkje](https://www.pietschsoft.com/post/2024/03/22/javascript-include-file-in-another-javascript-file))
 
 # API endpoint toevoegen
 
