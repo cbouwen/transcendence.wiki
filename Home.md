@@ -1,4 +1,6 @@
-# Structuur diagram
+# Project structuur
+
+In de weergave hieronder is opzettelijk een hoop weggelaten om het overzichtelijk te houden.
 
 ```mermaid
 flowchart TB
