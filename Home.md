@@ -48,7 +48,7 @@ flowchart TB
     apiViews -- handles --> Wapi
 ```
 
-## Chronologisch
+## Chronologisch overzicht
 
 1. Je surft naar het adres van het project (`localhost:8000`)
 2. De browser krijgt `index.html` (de enige pagina die de browser op zal halen)
