@@ -47,6 +47,8 @@ flowchart TB
     indextemplate -- renders to --> index
     apiViews -- handles --> Wapi
 ```
+Je kunt deze structuur zelf navolgen door `transcendence/transcendence/urls.py` te openen en vanaf daar alle routes te volgen.
+
 
 ## Chronologisch overzicht
 
