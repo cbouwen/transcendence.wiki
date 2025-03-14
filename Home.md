@@ -15,7 +15,7 @@ FT_OAUTH_CLIENT_SECRET = "s-s4t2ud-c5e7726e452fbc1ac1b7b2eca59353a3dfba3d179da6f
 FT_OAUTH_AUTHORIZE_URL = "https://api.intra.42.fr/oauth/authorize"
 FT_OAUTH_TOKEN_URL = "https://api.intra.42.fr/oauth/token"
 FT_OAUTH_USERINFO_URL = "https://api.intra.42.fr/v2/me"
-FT_OAUTH_REDIRECT_URI =    "http://${HOSTNAME}:8000"
+FT_OAUTH_REDIRECT_URI =    "https://${HOSTNAME}:8000"
 
 
 JS_API_PATH = "/api"
