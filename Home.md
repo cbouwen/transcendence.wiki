@@ -11,7 +11,7 @@ APPS="accounts tetris pong chat"
 
 # 42 API
 FT_OAUTH_CLIENT_ID = "u-s4t2ud-106ab599e58a35bf00e2a4e2a3f6af8f27a450ca5e30e1c6643e1f78b68d65ae"
-FT_OAUTH_CLIENT_SECRET = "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"
+FT_OAUTH_CLIENT_SECRET = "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"
 FT_OAUTH_AUTHORIZE_URL = "https://api.intra.42.fr/oauth/authorize"
 FT_OAUTH_TOKEN_URL = "https://api.intra.42.fr/oauth/token"
 FT_OAUTH_USERINFO_URL = "https://api.intra.42.fr/v2/me"
