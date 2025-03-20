@@ -7,7 +7,7 @@ POSTGRES_DB=postgres
 POSTGRES_HOST=$POSTGRES_DB
 POSTGRES_PORT=5432
 
-APPS="accounts tetris pong chat"
+APPS="accounts tetris pong chat chat2"
 
 # 42 API
 FT_OAUTH_CLIENT_ID = "u-s4t2ud-106ab599e58a35bf00e2a4e2a3f6af8f27a450ca5e30e1c6643e1f78b68d65ae"
